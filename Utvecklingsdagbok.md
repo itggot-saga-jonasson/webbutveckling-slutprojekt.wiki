@@ -1,3 +1,19 @@
+# 2019-04-25
+
+### Vad har jag gjort?
+Jag ändrade min idé totalt eftersom jag insåg att idén jag hade inte skulle gå särskilt långt - den kändes väldigt begränsande och jag kunde inte fundera ut några bra idéer till hur jag skulle göra det bättre. Min nya idé är en streamingsida som parodierar Netflix :)
+
+### Vad gick bra?
+Jag lyckades få förvånansvärt mycket gjort idag! Jag har skapat layouten för sidan, vilket jag trodde skulle ta längre tid. Jag har flera idéer över hur jag ska fortsätta, vilket är bättre än förut (när jag inte hade några)!
+
+### Vilka problem hade jag?
+Jag kunde inte få loggan att sitta där jag ville först, men jag har löst det nu!
+
+### Vad ska göras nästa gång?
+Börja fylla sidan med riktig content och lägga till mer avancerade saker.
+
+
+
 # 2019-04-11
 
 ### Vad har jag gjort?
