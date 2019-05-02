@@ -1,3 +1,18 @@
+#2019-05-02
+
+### Vad har jag gjort?
+Jag har skapat några posters av serier som innehåll på sidan.
+
+### Vad gick bra?
+Jag lyckades skapa en... intressant... poster som blev... förvånansvärt bra?
+
+### Vilka problem hade jag?
+Inget direkt problem snarare än att jag önskar jag kunde jobbat snabbare och fått mer gjort.
+
+### Vad ska göras nästa gång?
+Antagligen fortsätta på samma sak (jag behöver många bilder...)
+
+
 # 2019-04-25
 
 ### Vad har jag gjort?
