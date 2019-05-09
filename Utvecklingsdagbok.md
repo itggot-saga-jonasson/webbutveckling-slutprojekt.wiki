@@ -1,3 +1,18 @@
+# 2019-05-09
+
+### Vad har jag gjort?
+Jag har skapat en fungerande "knapp" för beskrivningar och gjort några fler posters till serier.
+
+### Vad gick bra?
+Jag lyckades lösa ett problem som jag inte förstod! (jag fattade inte riktigt vad som orsakade problemet, men jag lyckades lösa det ändå Info-knappen gjorde att en massa tomrum dök upp till sidan av ett element på mobila enheter, men jag lyckades ändra på det så att det inte hände)
+
+### Vilka problem hade jag?
+Jag hade i början svårt att fundera ut hur jag skulle göra så att när man hovrar muspekaren över "info-knappen" så skulle en låda med en beskrivning dyka upp, men jag löste det till slut ändå. :)
+
+### Vad ska göras till nästa gång?
+"Ingenting", detta är sista lektionen jag har att jobba på detta projektet. Jag tror dock jag kommer skapa några fler posters hemma så jag kan fylla sidan med lite mer innehåll.
+
+
 # 2019-05-02
 
 ### Vad har jag gjort?
